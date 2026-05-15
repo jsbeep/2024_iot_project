@@ -3,13 +3,7 @@ import { initializeApp } from "firebase/app";
 import { getFirestore } from "firebase/firestore"
 
 const firebaseConfig = {
-  apiKey: "REDACTED",
-  authDomain: "iot-c449e.firebaseapp.com",
-  projectId: "iot-c449e",
-  storageBucket: "iot-c449e.appspot.com",
-  messagingSenderId: "779456775929",
-  appId: "1:779456775929:web:77234014956c2ca4c40428",
-  measurementId: "G-VFF34BHHW9"
+  // 비밀
 };
 
 const app = initializeApp(firebaseConfig);
