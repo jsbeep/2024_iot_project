@@ -21,3 +21,11 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# private notes
+/안돼이놈_노션페이지/
+/초안.md
+
+# secrets
+.env
+*adminsdk*.json
